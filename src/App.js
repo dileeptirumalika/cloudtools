@@ -1,25 +1,12 @@
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+function app(){
+  return(
+    <>
+    <h1>Welcome to the Cloud mapping</h1>
+    <h2>This platform is helps to get the very recent and updated lidar and camera and other sensor data</h2>
+    <h3> Those data is helps to visualize and analyze the environment even the vehicle is not on that location so with this data it is helps to speedup the vehicle and helps to safe ride by predicting the upcoming obstacles and traffic on that route.</h3>
+    <h4> This is a opensource project so which vehicle is using this data those vehicles need to share their sensors data to create the new map.</h4>
+    </>
+  )
 }
 
-export default App;
+export default app;
